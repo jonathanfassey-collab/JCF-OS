@@ -2394,7 +2394,7 @@ function StoreCalendar({ myReservations, rates, onClickEntry }) {
           );
         })}
       </div>
-      <div style={{ padding:"0 16px 4px", fontSize:10, color:"#9CA3AF", textAlign:"center" }}>Budget estimatif HT — facturation finale par JCF Luxtalent</div>
+      {!HIDE_PRICES && <div style={{ padding:"0 16px 4px", fontSize:10, color:"#9CA3AF", textAlign:"center" }}>Budget estimatif HT — facturation finale par JCF Luxtalent</div>}
     </div>
   );
 }
